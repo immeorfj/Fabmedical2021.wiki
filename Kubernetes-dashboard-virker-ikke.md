@@ -1,4 +1,4 @@
-# Kubernetes dashboard fejler
+# Gennemfør Kubernetes dashboard handlinger via kubectl
 Hvis Kubernetes dashboard ikke fungerer kan handlinger udføres via bash kommandoer i stedet
 
 ## Exercise 3
